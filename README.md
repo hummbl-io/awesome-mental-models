@@ -49,7 +49,7 @@ Named reasoning systems that organize multiple models:
 - [Wardley Mapping](https://medium.com/wardleymaps) - Simon Wardley's value-chain evolution maps for strategy.
 - [Viable System Model](https://en.wikipedia.org/wiki/Viable_system_model) - Stafford Beer's cybernetic model of organizational viability.
 - [OODA Loop](https://en.wikipedia.org/wiki/OODA_loop) - John Boyd's observe-orient-decide-act decision cycle.
-- [Lattice of mental models](https://fs.blog/munger-latticework/) - Munger's framing: models only work when connected across disciplines.
+- [Lattice of mental models](https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/) - Munger's framing: models only work when connected across disciplines.
 
 ## Executable & Programmable Models
 
@@ -64,7 +64,7 @@ Models you can run, not just read:
 
 - [Cognitive Bias Codex](https://upload.wikimedia.org/wikipedia/commons/6/65/Cognitive_bias_codex_en.svg) - The famous map of 180+ biases, organized by the four problems brains evolved to solve.
 - [yourbias.is](https://yourbias.is/) - Poster and definitions for the 24 most consequential biases.
-- [yourlogicalfallacyis](https://yourlogicalfallacy.is/) - Canonical logical-fallacy reference.
+- [yourlogicalfallacyis](https://yourlogicalfallacyis.com/) - Canonical logical-fallacy reference.
 
 ## Tools for Thought
 
